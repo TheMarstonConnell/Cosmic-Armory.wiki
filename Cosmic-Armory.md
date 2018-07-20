@@ -1,6 +1,7 @@
 Welcome to Cosmic Armory, this mod adds some great new passive machines as well some new crafting systems. The end goal of this mod is to add weapons and armor in a way that doesn't feel like just another mo'swords mod.
 
 
+Don't forget that the best way to stay current on the crafting recipes and such, download and use JEI, it helps so much especially if I forget to add something here.
 ***
 
 **Features**
