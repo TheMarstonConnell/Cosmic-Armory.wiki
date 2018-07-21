@@ -8,5 +8,6 @@
 * [Meteorite](https://github.com/TheMarstonConnell/Cosmic-Armory/wiki/Meteorite)
 * [Dense Steel](https://github.com/TheMarstonConnell/Cosmic-Armory/wiki/Dense-Steel)
 * [Comet Tail](https://github.com/TheMarstonConnell/Cosmic-Armory/wiki/Comet-Tail)
+* [The Three Gemstones](https://github.com/TheMarstonConnell/Cosmic-Armory/wiki/The-Gemstones)
 3. Misc.
 * Coming soon...
