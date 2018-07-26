@@ -4,6 +4,7 @@
 * [Cosmic Compressor](https://github.com/TheMarstonConnell/Cosmic-Armory/wiki/Cosmic-Compressor)
 * [Bedrock Miner](https://github.com/TheMarstonConnell/Cosmic-Armory/wiki/Bedrock-Miner)
 * [Solar Dust Collector](https://github.com/TheMarstonConnell/Cosmic-Armory/wiki/Solar-Dust-Collector)
+* [Astral Well](https://github.com/TheMarstonConnell/Cosmic-Armory/wiki/Astral-Well)
 2. Materials
 * [Meteorite](https://github.com/TheMarstonConnell/Cosmic-Armory/wiki/Meteorite)
 * [Dense Steel](https://github.com/TheMarstonConnell/Cosmic-Armory/wiki/Dense-Steel)
