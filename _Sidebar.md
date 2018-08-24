@@ -10,6 +10,7 @@
 * [Dense Steel](https://github.com/TheMarstonConnell/Cosmic-Armory/wiki/Dense-Steel)
 * [Comet Tail](https://github.com/TheMarstonConnell/Cosmic-Armory/wiki/Comet-Tail)
 * [The Three Gemstones](https://github.com/TheMarstonConnell/Cosmic-Armory/wiki/The-Gemstones)
+* [Compressed Gold](https://github.com/TheMarstonConnell/Cosmic-Armory/wiki/Compressed-Gold)
 3. Weapons, Armor and Tools
 * [Horizon Breaker](https://github.com/TheMarstonConnell/Cosmic-Armory/wiki/Horizon-Breaker)
 * [Titan Hammer](https://github.com/TheMarstonConnell/Cosmic-Armory/wiki/Titan-Hammer)
