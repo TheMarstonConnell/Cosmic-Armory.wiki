@@ -1,0 +1,1 @@
+The cosmic gauntlet is the most interesting weapon in this mod (maybe it won't be soon...). It allows the user to throw fireballs wherever they are looking. As well it functions as a very usable melee weapon with a whopping 35 attack damage. Use JEI to find the recipe. It requires each of the three gemstones and compressed gold.
